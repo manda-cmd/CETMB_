@@ -71,7 +71,7 @@ border-radius: 0 0 100px 100px;
        }
 .img_a{
 height: 100%;
-/* object-fit:cover; */
+object-fit:cover;
 
 }
   .site-footer{
@@ -205,3 +205,19 @@ color: #94132f;
 .vrai span{
   color: #8d0a27;
 }
+.GAR{
+    margin-top: 3rem;
+}
+.BIEN img{
+border-radius: 6%;
+}
+.BIEN img{
+border: solid;
+border-color: #c49248;
+box-shadow: 0 18px 40px #f1c445;
+}
+.BIEN:hover{
+transform: scale(1.02);
+}
+
+
